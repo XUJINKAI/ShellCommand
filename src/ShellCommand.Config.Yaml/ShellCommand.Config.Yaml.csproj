@@ -5,6 +5,6 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\ShellCommand.Core\ShellCommand.Core.csproj" />
-    <PackageReference Include="YamlDotNet" Version="7.0.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 </Project>
